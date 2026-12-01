@@ -9,7 +9,7 @@
   "latest_build": 43,
   "release_date": "2026-11-26",
   "enforce_apk_sha256": true,
-  "allowed_apk_sha256": [sha256:634835b3430581bfad52bab484e67292b555d01f43432b6dc7c4efs637ad14396],
+  "allowed_apk_sha256": [sha256:9324835b3430581bfad52bab484e67292b555d01f43432b6dc7c4ef637ad14396],
   "update_url": "https://github.com/Alluka-id/keyflaw-release/releases/latest",
   "apk_url": "https://github.com/Alluka-id/keyflaw-release/releases/latest/download/KeyflawX-1.6.0-universal.apk",
   "telegram_url": "https://t.me/+I7QEqrwFZaJlNmQ1",
