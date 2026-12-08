@@ -12,12 +12,13 @@
   "telegram_url": "https://t.me/+I7QEqrwFZaJlNmQ1",
   "update_title": "Update Available",
   "update_message": "KeyflawX 1.7.1 (Build 45) is now available. Please update to continue.",
-  "changelog": 
-  ["-More optimization.
--Fixed pre render crashes
--Removed dead codes from the app
--Added more security and verification system. 
--Added some bugs so I can fix them later."],
+  "changelog": [
+    "More optimization",
+    "Fixed pre render crashes",
+    "Removed dead codes from the app",
+    "Added more security and verification system",
+    "Added some bugs so I can fix them later"
+  ],
   "enable_new_editor": true,
   "enable_ai_features": true,
   "enable_experimental_effects": false,
