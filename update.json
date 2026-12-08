@@ -3,27 +3,21 @@
   "maintenance_mode": false,
   "maintenance_title": "Temporarily Unavailable",
   "maintenance_message": "KeyflawX is currently under maintenance. Please try again later.",
-  "minimum_version": "1.6.0",
-  "minimum_build": 43,
-  "latest_version": "1.7.0",
-  "latest_build": 44,
-  "release_date": "2026-12-02",
-  "enforce_apk_sha256": true,
-  "allowed_apk_sha256": ["sha256:cf8ff21b653a97b502d8ab502292cfb52f438a8e032e04cb8866562028bb748d"],
+  "minimum_version": "1.7.1",
+  "minimum_build": 45,
+  "latest_version": "1.7.1",
+  "latest_build": 45,
+  "release_date": "2026-12-07",
   "update_url": "https://t.me/+I7QEqrwFZaJlNmQ1",
-  "apk_url": "https://github.com/Alluka-id/keyflaw-release/releases/latest/download/KeyflawX-1.7.0-universal.apk",
   "telegram_url": "https://t.me/+I7QEqrwFZaJlNmQ1",
   "update_title": "Update Available",
-  "update_message": "KeyflawX 1.7.0 (Build 44) is now available with timeline Motion Blur & 3D toggles, AM-style Transform mode, Wave curve sharpness control, improved Primary Color contrast, and Portrait/Landscape UI upgrades.",
-  "changelog": [
-    "KeyflawX 1.7.0",
-    "Added quick Motion Blur & 3D Layer toggles directly in the timeline column",
-    "Added new Transform Move Style mode (AM-style)",
-    "Added sharpness handle to the Wave curve and removed the Recent curves list",
-    "Removed Easy Ease",
-    "Improved Primary Color theme with cleaner automatic contrast",
-    "Improved Portrait & Landscape UI/UX with automatic panel position persistence"
-  ],
+  "update_message": "KeyflawX 1.7.1 (Build 45) is now available. Please update to continue.",
+  "changelog": 
+  ["-More optimization.
+-Fixed pre render crashes
+-Removed dead codes from the app
+-Added more security and verification system. 
+-Added some bugs so I can fix them later."],
   "enable_new_editor": true,
   "enable_ai_features": true,
   "enable_experimental_effects": false,
