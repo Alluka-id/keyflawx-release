@@ -11,14 +11,14 @@
   "update_url": "https://t.me/+I7QEqrwFZaJlNmQ1",
   "telegram_url": "https://t.me/+I7QEqrwFZaJlNmQ1",
   "update_title": "Update Available",
-  "update_message": "KeyflawX 1.7.2 (Build 46) is now available. Please update to continue.",
+  "update_message": "KeyflawX 1.8.0 (Build 48) is now available. Please update to continue.",
   "changelog": [
-    "• KeyflawX Scripts: Automate your edits with an After Effects–inspired scripting system that brings one-tap tools right to your side rail to speed up your workflow.",
-    "• Frame-by-Frame Scrubbing : Hold down the right skip button to step through your timeline frame by frame with precision.",
-    "• Image Rotobrush : Rotobrush now works on images, letting you easily cut out subjects from still photos in seconds.",
-    "• Time Remapping : Control speed, freezes, and velocity curves directly with keyframes—just like in After Effects.",
-    "• Bug Fixes: Fixed the bugs that were accidentally added by me in the previous version. 😅",
-    "• Bonus: Added a few more bugs just for fun—good luck finding them! 🕵️‍♂️"
+    "•Premium Effects: Added high-tier effect suites inspired by After Effects (AE), Ultra Motion (UM), and Node.",
+    "•Upgraded Scripting System: Expanded with deeper API connections and kfmatte (AI/Model support) for advanced masking and automation.",
+    "•kfpack V2: Completely upgraded the plugin system to its maximum potential for faster, more complex custom effects.",
+    "• Keyframes jumping when a layer is parented to a rotated or scaled layer.",
+    "• Preview audio cutting out and long videos running out of memory.",
+    "• Blank preview rendering on the last frame."
   ],
   "enable_new_editor": true,
   "enable_ai_features": true,
